@@ -8,7 +8,7 @@ A facial-recognition door lock on an FPGA: the **LBPH face-recognition algorithm
 
 ## Concept
 
-<p align="center"><img src="docs/architecture.png" width="680" alt="System architecture: proximity sensor, OV7670 camera, MicroBlaze, I2C and DVP controllers on AXI4-Lite, lock driven through a PMOD"></p>
+<p align="center"><img src="docs/architecture.png" width="680" alt="System architecture on the Nexys Video: MicroBlaze driving the lock through a PMOD and configuring the camera and proximity sensor over I2C, LBPH block with BRAM, and VGA controller connected to a monitor"></p>
 
 1. A **VCNL4040 proximity sensor** (I²C) detects someone approaching and raises an **interrupt**.
 2. An **OV7670 camera** captures the face.
